@@ -1,0 +1,96 @@
+.container {
+    /* border: 2px solid; */
+    /* height: 260px; */
+    padding-bottom: 50px;
+}
+.unicode{
+    display: inline-block;
+    padding-left: 10px;
+    font-size: 25px;
+}
+.h{
+    display: inline-block;
+    padding-left: 500px;
+}
+
+.mail{
+    display: inline-block;
+    padding-left: 400px;
+}
+.child-1{
+    display: inline-block;
+    /* border: 2px solid red; */
+    /* height: 400px; */
+    width: 250px;
+    margin-left: 50px;
+}
+.child-2{
+   display: inline-block;
+    /* border: 2px solid red; */
+    /* height: 400px; */
+    width: 250px;
+    margin-left: 50px;
+}
+.child-3{
+    display: inline-block;
+    /* border: 2px solid red; */
+    /* height: 400px; */
+    width: 250px;
+    margin-left: 50px;
+}
+.child-4{
+    display: inline-block;
+    /* border: 2px solid red; */
+    /* height: 400px; */
+    width: 250px;
+    margin-left: 50px;
+}
+.child-5{
+    display: inline-block;
+    /* border: 2px solid red; */
+    /* height: 400px; */
+    width: 250px;
+    margin-left: 50px;
+}
+.child-6{
+    display: inline-block;
+    /* border: 2px solid red; */
+    /* height: 400px; */
+    width: 250px;
+    margin-left: 50px;
+}
+.child-7{
+    display: inline-block;
+    /* border: 2px solid red; */
+    /* height: 400px; */
+    width: 250px;
+    margin-left: 50px;
+}
+.child-8{
+    display: inline-block;
+    /* border: 2px solid red; */
+    /* height: 400px; */
+    width: 250px;
+    margin-left: 50px;
+}
+img {
+    width : 100%;
+}
+.H2{
+    
+}
+.image{
+    padding: 100px 200px 0px 200px;
+}
+.line{
+    padding: 50px 100px 20px 550px ;
+}
+.line1{
+    padding: 0px 100px 10px 500px ;
+}
+.para{
+    padding-left: 5%;
+    padding-right: 10%;
+    font-style: italic;
+    align-content: justify;
+}
